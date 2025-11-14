@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIBLI - User Flow Chart</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(to bottom right, #f8fafc, #ecfdf5);
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            max-width: 1400px;
+        }
+        h1 {
+            text-align: center;
+            color: #1e293b;
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #64748b;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+        svg {
+            width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>TIBLI - USER FLOW CHART</h1>
+        <div class="subtitle">მომხმარებლის მოგზაურობა პირველი ინტერაქციიდან ლოიალობამდე</div>
+        
+        <svg viewBox="0 0 1600 2200" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+                    <polygon points="0 0, 10 3, 0 6" fill="#475569" />
+                </marker>
+                <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+                    <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.2"/>
+                </filter>
+            </defs>
+
+            <rect width="1600" height="2200" fill="#f8fafc"/>
+
+            <ellipse cx="800" cy="180" rx="100" ry="50" fill="#10b981" stroke="#059669" stroke-width="3" filter="url(#shadow)"/>
+            <text x="800" y="192" font-size="24" font-weight="bold" text-anchor="middle" fill="white">START</text>
+
+            <line x1="800" y1="230" x2="800" y2="290" stroke="#475569" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+            <path d="M 800 290 L 920 360 L 800 430 L 680 360 Z" fill="#38bdf8" stroke="#0284c7" stroke-width="3" filter="url(#shadow)"/>
+            <text x="800" y="355" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">როგორ გაიგო</text>
+            <text x="800" y="380" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">ბრენდზე?</text>
+
+            <line x1="680" y1="360" x2="280" y2="360" stroke="#475569" stroke-width="3" marker-end="url(#arrowhead)"/>
+            <text x="450" y="345" font-size="16" text-anchor="middle" fill="#475569" font-weight="bold">Social Media</text>
+            
+            <rect x="120" y="310" width="200" height="100" rx="15" fill="#34d399" stroke="#10b981" stroke-width="3" filter="url(#shadow)"/>
+            <text x="220" y="350" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">Instagram/Facebook/</text>
+            <text x="220" y="375" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">TikTok</text>
+            <text x="220" y="398" font-size="15" text-anchor="middle" fill="#ffffff">ინფლუენსერი</text>
+
+            <line x1="740" y1="430" x2="520" y2="570" stroke="#475569" stroke-width="3" marker-end="url(#arrowhead)"/>
+            <text x="610" y="490" font-size="16" text-anchor="middle" fill="#475569" font-weight="bold">რეკომენდაცია</text>
+            
+            <rect x="420" y="570" width="200" height="90" rx="15" fill="#34d399" stroke="#10b981" stroke-width="3" filter="url(#shadow)"/>
+            <text x="520" y="610" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">მეგობრის</text>
+            <text x="520" y="640" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">რეკომენდაცია</text>
+
+            <line x1="860" y1="430" x2="1080" y2="570" stroke="#475569" stroke-width="3" marker-end="url(#arrowhead)"/>
+            <text x="990" y="490" font-size="16" text-anchor="middle" fill="#475569" font-weight="bold">პრემიუმ ადგილი</text>
+            
+            <rect x="980" y="570" width="200" height="90" rx="15" fill="#34d399" stroke="#10b981" stroke-width="3" filter="url(#shadow)"/>
+            <text x="1080" y="610" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">კაფე/სასტუმრო/</text>
+            <text x="1080" y="640" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">რესტორანი</text>
+
+            <line x1="920" y1="360" x2="1280" y2="360" stroke="#475569" stroke-width="3" marker-end="url(#arrowhead)"/>
+            <text x="1130" y="345" font-size="16" text-anchor="middle" fill="#475569" font-weight="bold">რეკლამა</text>
+            
+            <rect x="1280" y="310" width="200" height="100" rx="15" fill="#34d399" stroke="#10b981" stroke-width="3" filter="url(#shadow)"/>
+            <text x="1380" y="350" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">Online</text>
+            <text x="1380" y="375" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">სარეკლამო</text>
+            <text x="1380" y="398" font-size="15" text-anchor="middle" fill="#ffffff">კამპანია</text>
+
+            <line x1="220" y1="410" x2="690" y2="720" stroke="#475569" stroke-width="3" marker-end="url(#arrowhead)"/>
+            <line x1="520" y1="660" x2="690" y2="720" stroke="#475569" stroke-width="3" marker-end="url(#arrowhead)"/>
+            <line x1="1080" y1="660" x2="910" y2="720" stroke="#475569" stroke-width="3" marker-end="url(#arrowhead)"/>
+            <line x1="1380" y1="410" x2="910" y2="720" stroke="#475569" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+            <rect x="680" y="720" width="240" height="90" rx="15" fill="#22d3ee" stroke="#06b6d4" stroke-width="3" filter="url(#shadow)"/>
+            <text x="800" y="760" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">ეწვევა ვებგვერდს/</text>
+            <text x="800" y="790" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">Instagram გვერდს</text>
+
+            <line x1="800" y1="810" x2="800" y2="870" stroke="#475569" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+            <rect x="650" y="870" width="300" height="120" rx="15" fill="#22d3ee" stroke="#06b6d4" stroke-width="3" filter="url(#shadow)"/>
+            <text x="800" y="905" font-size="16" text-anchor="middle" fill="#ffffff">• კითხულობს ბლენდების შესახებ</text>
+            <text x="800" y="930" font-size="16" text-anchor="middle" fill="#ffffff">• უყურებს ფოტო/ვიდეო კონტენტს</text>
+            <text x="800" y="955" font-size="16" text-anchor="middle" fill="#ffffff">• სწავლობს სარგებელს</text>
+            <text x="800" y="978" font-size="16" text-anchor="middle" fill="#ffffff">• კითხულობს Review-ებს</text>
+
+            <line x1="800" y1="990" x2="800" y2="1050" stroke="#475569" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+            <rect x="680" y="1050" width="240" height="90" rx="15" fill="#a78bfa" stroke="#8b5cf6" stroke-width="3" filter="url(#shadow)"/>
+            <text x="800" y="1085" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">ავსებს ქუიზს</text>
+            <text x="800" y="1115" font-size="16" text-anchor="middle" fill="#ffffff">"რომელი ჩაი მჭირდება?"</text>
+
+            <line x1="800" y1="1140" x2="800" y2="1200" stroke="#475569" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+            <rect x="630" y="1200" width="340" height="140" rx="15" fill="#a78bfa" stroke="#8b5cf6" stroke-width="3" filter="url(#shadow)"/>
+            <text x="800" y="1235" font-size="16" text-anchor="middle" fill="#ffffff">• იწონებს და აკომენტარებს</text>
+            <text x="800" y="1260" font-size="16" text-anchor="middle" fill="#ffffff">• აზიარებს Story-ზე</text>
+            <text x="800" y="1285" font-size="16" text-anchor="middle" fill="#ffffff">• ადარებს ფასებს</text>
+            <text x="800" y="1310" font-size="16" text-anchor="middle" fill="#ffffff">• ამოწმებს შემადგენლობას</text>
+            <text x="800" y="1333" font-size="16" text-anchor="middle" fill="#ffffff">• სვამს კითხვებს DM-ში</text>
+
+            <line x1="800" y1="1340" x2="800" y2="1400" stroke="#475569" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+            <path d="M 800 1400 L 940 1490 L 800 1580 L 660 1490 Z" fill="#fbbf24" stroke="#f59e0b" stroke-width="3" filter="url(#shadow)"/>
+            <text x="800" y="1485" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">მზადაა</text>
+            <text x="800" y="1510" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">შესაძენად?</text>
+
+            <line x1="660" y1="1490" x2="450" y2="1490" stroke="#475569" stroke-width="3" marker-end="url(#arrowhead)"/>
+            <text x="540" y="1475" font-size="18" text-anchor="middle" fill="#ef4444" font-weight="bold">არა</text>
+            
+            <rect x="300" y="1440" width="180" height="100" rx="15" fill="#fca5a5" stroke="#ef4444" stroke-width="3" filter="url(#shadow)"/>
+            <text x="390" y="1475" font-size="16" text-anchor="middle" fill="#ffffff">აგრძელებს</text>
+            <text x="390" y="1500" font-size="16" text-anchor="middle" fill="#ffffff">დათვალიერებას</text>
+            <text x="390" y="1525" font-size="14" text-anchor="middle" fill="#ffffff">(Newsletter)</text>
+
+            <line x1="800" y1="1580" x2="800" y2="1660" stroke="#475569" stroke-width="3" marker-end="url(#arrowhead)"/>
+            <text x="850" y="1630" font-size="18" text-anchor="middle" fill="#10b981" font-weight="bold">დიახ</text>
+
+            <rect x="650" y="1660" width="300" height="120" rx="15" fill="#f472b6" stroke="#ec4899" stroke-width="3" filter="url(#shadow)"/>
+            <text x="800" y="1695" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">შეძენის პროცესი:</text>
+            <text x="800" y="1720" font-size="16" text-anchor="middle" fill="#ffffff">• ამატებს კალათაში</text>
+            <text x="800" y="1745" font-size="16" text-anchor="middle" fill="#ffffff">• იყენებს პრომო კოდს</text>
+            <text x="800" y="1768" font-size="16" text-anchor="middle" fill="#ffffff">• იხდის</text>
+
+            <line x1="800" y1="1780" x2="800" y2="1840" stroke="#475569" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+            <rect x="680" y="1840" width="240" height="90" rx="15" fill="#f472b6" stroke="#ec4899" stroke-width="3" filter="url(#shadow)"/>
+            <text x="800" y="1875" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">იღებს შეკვეთას</text>
+            <text x="800" y="1905" font-size="16" text-anchor="middle" fill="#ffffff">პრემიუმ შეფუთვაში</text>
+
+            <line x1="800" y1="1930" x2="800" y2="1990" stroke="#475569" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+            <rect x="620" y="1990" width="360" height="160" rx="15" fill="#c084fc" stroke="#a855f7" stroke-width="3" filter="url(#shadow)"/>
+            <text x="800" y="2025" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">გამოცდილება და ლოიალობა:</text>
+            <text x="800" y="2055" font-size="16" text-anchor="middle" fill="#ffffff">• აზიარებს Unboxing-ს</text>
+            <text x="800" y="2080" font-size="16" text-anchor="middle" fill="#ffffff">• წერს Review-ს</text>
+            <text x="800" y="2105" font-size="16" text-anchor="middle" fill="#ffffff">• ხდება მუდმივი მომხმარებელი</text>
+            <text x="800" y="2130" font-size="16" text-anchor="middle" fill="#ffffff">• რეკომენდაციას უწევს მეგობრებს</text>
+
+            <path d="M 620 2070 Q 250 2070 250 1490 Q 250 950 320 950" 
+                  stroke="#10b981" stroke-width="3" fill="none" marker-end="url(#arrowhead)" stroke-dasharray="10,5"/>
+            <text x="180" y="1500" font-size="16" fill="#10b981" font-weight="bold">ავრცელებს</text>
+            <text x="180" y="1525" font-size="16" fill="#10b981" font-weight="bold">ინფორმაციას</text>
+
+            <g transform="translate(1200, 1700)">
+                <rect x="0" y="0" width="350" height="380" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" filter="url(#shadow)"/>
+                <text x="175" y="35" font-size="22" font-weight="bold" text-anchor="middle" fill="#1e293b">LEGEND</text>
+                
+                <rect x="20" y="60" width="60" height="40" rx="8" fill="#34d399" stroke="#10b981" stroke-width="2"/>
+                <text x="95" y="85" font-size="18" fill="#1e293b">ცნობადობა</text>
+                
+                <rect x="20" y="120" width="60" height="40" rx="8" fill="#22d3ee" stroke="#06b6d4" stroke-width="2"/>
+                <text x="95" y="145" font-size="18" fill="#1e293b">ინტერესი</text>
+                
+                <rect x="20" y="180" width="60" height="40" rx="8" fill="#a78bfa" stroke="#8b5cf6" stroke-width="2"/>
+                <text x="95" y="205" font-size="18" fill="#1e293b">ჩართულობა</text>
+                
+                <rect x="20" y="240" width="60" height="40" rx="8" fill="#f472b6" stroke="#ec4899" stroke-width="2"/>
+                <text x="95" y="265" font-size="18" fill="#1e293b">შეძენა</text>
+                
+                <rect x="20" y="300" width="60" height="40" rx="8" fill="#c084fc" stroke="#a855f7" stroke-width="2"/>
+                <text x="95" y="325" font-size="18" fill="#1e293b">ლოიალობა</text>
+            </g>
+        </svg>
+    </div>
+</body>
+</html>
